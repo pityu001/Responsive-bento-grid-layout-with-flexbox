@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>photo bento grid</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #fff;
+      }
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 10px;
+      }
+      ul,
+      li {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .links {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin-bottom: 10px;
+      }
+      .links a {
+        text-decoration: none;
+        color: black;
+        background-color: whitesmoke;
+        padding: 10px;
+        border-radius: 10px;
+      }
+      .container {
+        margin: 50px auto;
+        max-width: 1400px;
+      }
+      .boxes {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .small-boxes {
+        display: flex;
+        gap: 10px;
+      }
+      .wrapper {
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+      .main-box {
+        width: 400px;
+        height: 400px;
+        background-color: #f0f0f0;
+        border-radius: 50px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        box-sizing: border-box;
+      }
+      .big-box {
+        width: 100%;
+        height: 220px;
+        background-color: #ccc;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      .big-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .small-box {
+        width: 100px;
+        height: 100px;
+        background-color: #ccc;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      .small-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .title {
+        display: flex;
+        flex-direction: column;
+      }
+      .title p {
+        margin: 5px 0 0 0;
+        font-weight: bold;
+      }
+      .flex {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .icons {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+      }
+      @media (max-width: 600px) {
+        .wrapper {
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+        }
+        .navbar {
+          flex-direction: column;
+          gap: 15px;
+        }
+        .links {
+          flex-wrap: wrap;
+        }
+      }
+      img:hover {
+        opacity: 0.2;
+      }
+      .navbar a:hover {
+        cursor: pointer;
+        color: firebrick;
+        background: floralwhite;
+        font-style: italic;
+        font-weight: lighter;
+      }
+      img {
+        transition: 500ms ease-in-out all;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar">
+        <ul class="logo">
+          <li>Popular photos</li>
+        </ul>
+
+        <ul class="links">
+          <li><a href="#">Profile</a></li>
+          <li><a href="#">New York</a></li>
+          <li><a href="#">Relaxing</a></li>
+          <li><a href="#">Person</a></li>
+          <li><a href="#">Fashion</a></li>
+        </ul>
+      </nav>
+
+      <div class="wrapper">
+        <!-- Architecture Box -->
+        <div class="main-box">
+          <div class="boxes">
+            <div class="big-box">
+              <img
+                src="images/building1.jpg"
+                alt="building-1"
+              />
+            </div>
+            <div class="small-boxes">
+              <div class="title">
+                <div class="small-box">
+                  <img
+                    src="images/building2.jpg"
+                    alt="building-2"
+                  />
+                </div>
+                <p>architecture</p>
+              </div>
+              <div class="small-box">
+                <img
+                  src="images/building3.jpg"
+                  alt="building-3"
+                />
+              </div>
+              <div class="flex">
+                <div class="small-box">
+                  <img
+                    src="images/building4.jpg"
+                    alt="building-4"
+                  />
+                </div>
+                <div cl ass="icons">
+                  <i class="fa-solid fa-image"></i>
+                  <span>942</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Nature Box -->
+        <div class="main-box">
+          <div class="boxes">
+            <div class="big-box">
+              <img
+                src="images/nature1.jpg"
+                alt="nature-1"
+              />
+            </div>
+            <div class="small-boxes">
+              <div class="title">
+                <div class="small-box">
+                  <img
+                    src="images/nature2.jpg"
+                    alt="nature-2"
+                  />
+                </div>
+                <p>Nature</p>
+              </div>
+              <div class="small-box">
+                <img
+                  src="images/nature3.jpg"
+                  alt="nature-3"
+                />
+              </div>
+              <div class="flex">
+                <div class="small-box">
+                  <img
+                    src="images/nature4.jpg"
+                    alt="nature-4"
+                  />
+                </div>
+                <div class="icons">
+                  <i class="fa-solid fa-image"></i>
+                  <span>3k</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fish Box -->
+        <div class="main-box">
+          <div class="boxes">
+            <div class="big-box">
+              <img
+                src="images/fish1.jpg"
+                alt="fish-1"
+              />
+            </div>
+            <div class="small-boxes">
+              <div class="title">
+                <div class="small-box">
+                  <img
+                    src="images/fish2.jpg"
+                    alt="fish-2"
+                  />
+                </div>
+                <p>Fish</p>
+              </div>
+              <div class="small-box">
+                <img
+                  src="images/fish3.jpg"
+                  alt="fish-3"
+                />
+              </div>
+              <div class="flex">
+                <div class="small-box">
+                  <img
+                    src="images/fish4.jpg"
+                    alt="fish-4"
+                  />
+                </div>
+                <div class="icons">
+                  <i class="fa-solid fa-image"></i>
+                  <span>942</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
